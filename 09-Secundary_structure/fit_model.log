@@ -1,0 +1,108 @@
+Cargando paquete requerido: nlme
+This is mgcv 1.9-4. For overview type '?mgcv'.
+
+Adjuntando el paquete: ‘dplyr’
+
+The following object is masked from ‘package:nlme’:
+
+    collapse
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+[1/4] Reading input arguments
+[2/4] Preparing data
+Number of observations: 745 
+Number of positions: 291 
+[3/4] Fitting GAM
+
+Family: gaulss 
+Link function: identity logb 
+
+Formula:
+value ~ s(position, k = k_mean) + mutation_type
+~s(position, k = k_scale) + mutation_type
+
+Parametric coefficients:
+                   Estimate Std. Error z value Pr(>|z|)    
+(Intercept)        -1.42591    0.61882  -2.304  0.02121 *  
+mutation_typeA>G   -0.07180    0.83927  -0.086  0.93182    
+mutation_typeA>U    0.37151    0.87987   0.422  0.67286    
+mutation_typeC>A    0.98721    0.93229   1.059  0.28965    
+mutation_typeC>G    0.93815    1.00010   0.938  0.34822    
+mutation_typeC>U    1.05155    0.76092   1.382  0.16699    
+mutation_typeG>A    0.50752    0.93494   0.543  0.58724    
+mutation_typeG>C    1.73228    1.03586   1.672  0.09446 .  
+mutation_typeG>U    0.06151    0.89012   0.069  0.94490    
+mutation_typeU>A    0.91666    0.76260   1.202  0.22936    
+mutation_typeU>C    0.95691    0.85070   1.125  0.26065    
+mutation_typeU>G    0.53246    0.83599   0.637  0.52418    
+(Intercept).1       1.45271    0.10578  13.733  < 2e-16 ***
+mutation_typeA>G.1  0.03025    0.14366   0.211  0.83325    
+mutation_typeA>U.1  0.01870    0.14819   0.126  0.89959    
+mutation_typeC>A.1  0.23995    0.14191   1.691  0.09086 .  
+mutation_typeC>G.1  0.29100    0.14927   1.949  0.05124 .  
+mutation_typeC>U.1 -0.10833    0.13335  -0.812  0.41658    
+mutation_typeG>A.1  0.38154    0.13460   2.835  0.00459 ** 
+mutation_typeG>C.1  0.41552    0.13981   2.972  0.00296 ** 
+mutation_typeG>U.1  0.19797    0.14002   1.414  0.15738    
+mutation_typeU>A.1 -0.34083    0.14561  -2.341  0.01925 *  
+mutation_typeU>C.1  0.04591    0.14305   0.321  0.74826    
+mutation_typeU>G.1 -0.04658    0.14410  -0.323  0.74652    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Approximate significance of smooth terms:
+                 edf Ref.df Chi.sq p-value    
+s(position)   21.570  23.40 320.80  <2e-16 ***
+s.1(position)  3.448   4.27  11.62  0.0266 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Deviance explained =   35%
+-REML = 2291.8  Scale est. = 1         n = 745
+              k'       edf   k-index p-value
+s(position)   24 21.569912 0.8507585       0
+s.1(position)  9  3.448488 0.8507585       0
+[4/4] Saving positional effect plots
+Avisos:
+1: In plot.window(...) : "shade" es un parámetro gráfico inválido
+2: In plot.xy(xy, type, ...) : "shade" es un parámetro gráfico inválido
+3: In axis(side = side, at = at, labels = labels, ...) :
+  "shade" es un parámetro gráfico inválido
+4: In axis(side = side, at = at, labels = labels, ...) :
+  "shade" es un parámetro gráfico inválido
+5: In box(...) : "shade" es un parámetro gráfico inválido
+6: In title(...) : "shade" es un parámetro gráfico inválido
+7: In plot.xy(xy.coords(x, y), type = type, ...) :
+  "shade" es un parámetro gráfico inválido
+8: In plot.xy(xy.coords(x, y), type = type, ...) :
+  "shade" es un parámetro gráfico inválido
+9: In axis(side = side, at = at, labels = labels, ...) :
+  "shade" es un parámetro gráfico inválido
+null device 
+          1 
+Avisos:
+1: In plot.window(...) : "shade" es un parámetro gráfico inválido
+2: In plot.xy(xy, type, ...) : "shade" es un parámetro gráfico inválido
+3: In axis(side = side, at = at, labels = labels, ...) :
+  "shade" es un parámetro gráfico inválido
+4: In axis(side = side, at = at, labels = labels, ...) :
+  "shade" es un parámetro gráfico inválido
+5: In box(...) : "shade" es un parámetro gráfico inválido
+6: In title(...) : "shade" es un parámetro gráfico inválido
+7: In plot.xy(xy.coords(x, y), type = type, ...) :
+  "shade" es un parámetro gráfico inválido
+8: In plot.xy(xy.coords(x, y), type = type, ...) :
+  "shade" es un parámetro gráfico inválido
+9: In axis(side = side, at = at, labels = labels, ...) :
+  "shade" es un parámetro gráfico inválido
+null device 
+          1 
+[OK] GAM analysis completed successfully
+GAM analysis completed successfully.
